@@ -930,7 +930,7 @@
     grid.innerHTML = '';
     projects.forEach((p) => {
       const title = currentLang === 'en' ? (p.titleEn || p.title) : p.title;
-      const yearLabel = currentLang === 'en' ? p.year : (p.year + ' г.');
+      const yearLabel = p.year;
       const card = document.createElement(p.link ? 'a' : 'div');
       card.className = 'project-card' + (p.link ? ' has-case' : '');
       if (p.link) card.href = p.link;
