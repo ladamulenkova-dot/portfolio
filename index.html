@@ -145,7 +145,6 @@
   }
 
 
-  #services{ padding-bottom: 0; }
 
   section{ padding: 80px 0; }
 
@@ -463,6 +462,13 @@
   .rule{ background: rgba(255,255,255,0.2); }
   .top-nav a.is-active{ opacity: 1; }
   @media (min-width: 861px){ .content-col{ margin-left: -5px; } }
+  #experience { scroll-margin-top: 24px; }
+  .experience-entry .service-left h2 { margin-bottom: 12px; }
+  .experience-entry .experience-role, .experience-entry .experience-period { margin: 0 0 6px; font-size: 15px; line-height: 1.4; }
+  .experience-entry .experience-period { opacity: .66; }
+  .experience-list { margin: 0; padding: 0; list-style: none; }
+  .experience-list li { font-size: 16px; line-height: 1.55; }
+  .experience-list li + li { margin-top: 12px; }
 </style>
 </head>
 <body>
@@ -476,8 +482,7 @@
         <nav class="top-nav">
           <a href="#values" data-ru="ценности" data-en="values">ценности</a>
           <a href="#projects" data-ru="проекты" data-en="projects">проекты</a>
-          <a href="#services" data-ru="услуги" data-en="services">услуги</a>
-          <a href="https://hh.ru/resume/04e2d5b6ff095a89dd0039ed1f674143397541?from=share_ios" data-ru="резюме" data-en="resume">резюме</a>
+          <a href="#experience" data-ru="опыт" data-en="experience">опыт</a>
           <div class="lang-switch">
             <button type="button" class="lang-btn active" data-lang="ru" onclick="setLang('ru')">ru</button>
             <span class="lang-sep">/</span>
@@ -531,141 +536,55 @@
     <div class="projects-grid" id="projects-grid"></div>
   </section>
 
-  <section id="services">
-    <div class="section-heading">
-      <h1 data-ru="услуги" data-en="services">услуги</h1>
-      <div class="rule"></div>
-    </div>
-
-    <div class="service">
+  <section id="experience">
+    <div class="section-heading"><h1 data-ru="опыт" data-en="experience">опыт</h1></div>
+    <article class="service experience-entry">
       <div class="service-left">
-        <h2 data-ru="веб-сайт" data-en="website">веб-сайт</h2>
-        <div class="price" data-ru="от 10 000 руб" data-en="from 10,000 &#8381;">от 10 000 руб</div>
+        <h2 data-ru="Независимая практика" data-en="Independent practice">Независимая практика</h2>
+        <p class="experience-role" data-ru="UX/UI-дизайнер" data-en="UX/UI Designer">UX/UI-дизайнер</p>
+        <p class="experience-period" data-ru="Август 2026 — настоящее время" data-en="August 2026 – Present">Август 2026 — настоящее время</p>
       </div>
       <div class="service-right">
-        <div class="service-intro">
-          <h3 data-ru="лендинг · магазин · корпоративный сайт · кабинет" data-en="landing page · store · corporate site · dashboard">лендинг · магазин · корпоративный сайт · кабинет</h3>
-          <p data-ru="проектирование/редизайн сайта вокруг задачи бизнеса — продать, объяснить, получить заявки либо дать пользователю доступ к сервису." data-en="designing/redesigning a site around the business goal — sell, explain, generate leads, or give users access to a service.">проектирование/редизайн сайта вокруг задачи бизнеса — продать, объяснить, получить заявки либо дать пользователю доступ к сервису.</p>
-        </div>
-        <div class="accordion">
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="брифинг" data-en="briefing">брифинг</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="определяю цель и ограничения — что должен сделать посетитель, и что мешает ему это сделать сейчас." data-en="i define the goal and constraints — what the visitor should do, and what's stopping them from doing it now.">определяю цель и ограничения — что должен сделать посетитель, и что мешает ему это сделать сейчас.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="прототип" data-en="prototype">прототип</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="собираю структуру страниц — какой блок отвечает за какую задачу, проектирую путь пользователя." data-en="i map out the page structure — which block handles which task — and design the user's path.">собираю структуру страниц — какой блок отвечает за какую задачу, проектирую путь пользователя.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="дизайн" data-en="design">дизайн</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="формирую визуальный язык сайта с учетом контекста и потребностей аудитории." data-en="i shape the visual language of the site based on context and audience needs.">формирую визуальный язык сайта с учетом контекста и потребностей аудитории.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="разработка" data-en="development">разработка</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="передаю в разработку и веду ревью — слежу, чтобы верстка совпадала с логикой макета." data-en="i hand off to development and review the build — making sure it matches the design logic.">передаю в разработку и веду ревью — слежу, чтобы верстка совпадала с логикой макета.</p></div>
-          </div>
-        </div>
+        <ul class="experience-list">
+          <li data-ru="Волонтёрский проект. Разработала многостраничный сайт для общественной организации. На сайте можно участвовать в жизни организации онлайн, забронировать проживание или сделать пожертвование. Личный кабинет сохраняет историю участия и помогает поддерживать связь со спонсорами." data-en="Volunteer project. Designed a multi-page website for a nonprofit where people can participate online, book a stay, or make a donation. The account area keeps a record of participation and helps the organization stay in touch with sponsors.">Волонтёрский проект. Разработала многостраничный сайт для общественной организации. На сайте можно участвовать в жизни организации онлайн, забронировать проживание или сделать пожертвование. Личный кабинет сохраняет историю участия и помогает поддерживать связь со спонсорами.</li>
+          <li data-ru="Коммерческий проект. Оцифровала процессы глэмпинга и с помощью ИИ разработала дашборд с показателями бизнеса. Команда стала тратить меньше времени на ручной учёт и больше внимания уделять гостям и продажам дополнительных услуг. Собственник смог сосредоточиться на стратегических задачах и работе с показателями." data-en="Commercial project. Digitized glamping operations and used AI to build a dashboard for business metrics. The team spent less time on manual recordkeeping and more time helping guests and selling additional services. The owner could focus more on strategy and tracking business performance.">Коммерческий проект. Оцифровала процессы глэмпинга и с помощью ИИ разработала дашборд с показателями бизнеса. Команда стала тратить меньше времени на ручной учёт и больше внимания уделять гостям и продажам дополнительных услуг. Собственник смог сосредоточиться на стратегических задачах и работе с показателями.</li>
+        </ul>
       </div>
-    </div>
-
-    <div class="service">
+    </article>
+    <article class="service experience-entry">
       <div class="service-left">
-        <h2 data-ru="сервис" data-en="service">сервис</h2>
-        <div class="price" data-ru="от 20 000 руб" data-en="from 20,000 &#8381;">от 20 000 руб</div>
+        <h2 data-ru="КуулКлевер (МясновЪ, Отдохни)" data-en="CoolClever (Myasnov, Otdokhni)">КуулКлевер (МясновЪ, Отдохни)</h2>
+        <p class="experience-role" data-ru="Продуктовый дизайнер" data-en="Product Designer">Продуктовый дизайнер</p>
+        <p class="experience-period" data-ru="Ноябрь 2023 — июль 2026" data-en="November 2023 – July 2026">Ноябрь 2023 — июль 2026</p>
       </div>
       <div class="service-right">
-        <div class="service-intro">
-          <h3 data-ru="saas · ai-автоматизация" data-en="saas · ai automation">saas · ai-автоматизация</h3>
-          <p data-ru="увеличение эффективности бизнес процессов с помощью цифровой автоматизации. подбираю самые оптимальные инструменты: веб-приложения, боты, ai-агенты." data-en="increasing business process efficiency through digital automation. i select the most optimal tools: web apps, bots, ai agents.">увеличение эффективности бизнес процессов с помощью цифровой автоматизации. подбираю самые оптимальные инструменты: веб-приложения, боты, ai-агенты.</p>
-        </div>
-        <div class="accordion">
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="аудит" data-en="audit">аудит</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="изучаю текущие процессы и точки, где теряется время или ресурсы." data-en="i study the current processes and pinpoint where time or resources are being lost.">изучаю текущие процессы и точки, где теряется время или ресурсы.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="диагностика" data-en="diagnostics">диагностика</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="определяю, что можно автоматизировать без потери качества." data-en="i identify what can be automated without losing quality.">определяю, что можно автоматизировать без потери качества.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="решение" data-en="solution">решение</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="подбираю и проектирую инструмент — веб-приложение, бот или ai-агент." data-en="i select and design the tool — a web app, bot or ai agent.">подбираю и проектирую инструмент — веб-приложение, бот или ai-агент.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="внедрение" data-en="implementation">внедрение</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="запускаю решение в работу и слежу, чтобы оно прижилось в процессах команды." data-en="i launch the solution and make sure it takes root in the team's processes.">запускаю решение в работу и слежу, чтобы оно прижилось в процессах команды.</p></div>
-          </div>
-        </div>
+        <ul class="experience-list">
+          <li data-ru="250+ магазинов, 5 000+ позиций в каталоге, 7 собственных производств и более 1 млн пользователей сайта и приложения для заказа продуктов." data-en="250+ stores, 5,000+ catalog items, seven production facilities, and over one million users of the grocery ordering website and app.">250+ магазинов, 5 000+ позиций в каталоге, 7 собственных производств и более 1 млн пользователей сайта и приложения для заказа продуктов.</li>
+          <li data-ru="Исследовала проблему брошенных корзин и довела до релиза изменения в сценарии покупки. После релиза вырос средний чек и сократилось время оформления заказа." data-en="Investigated cart abandonment and shipped changes to the purchase flow. After release, average order value increased and checkout took less time.">Исследовала проблему брошенных корзин и довела до релиза изменения в сценарии покупки. После релиза вырос средний чек и сократилось время оформления заказа.</li>
+          <li data-ru="Пересобрала навигацию каталога с 5 000+ позиций. После обновления сортировки и группировки товаров средний чек корзины вырос." data-en="Redesigned navigation for a catalog of over 5,000 items. Average basket value increased after updates to product sorting and grouping.">Пересобрала навигацию каталога с 5 000+ позиций. После обновления сортировки и группировки товаров средний чек корзины вырос.</li>
+          <li data-ru="Проектировала сценарии программы лояльности, покупки и использования подарочных карт." data-en="Designed loyalty workflows and flows for buying and redeeming gift cards.">Проектировала сценарии программы лояльности, покупки и использования подарочных карт.</li>
+          <li data-ru="Структурировала архитектуру сервисов и упростила шапку сайта, сохранив важные ссылки бренда." data-en="Organized the service architecture and simplified the site header while retaining important brand links.">Структурировала архитектуру сервисов и упростила шапку сайта, сохранив важные ссылки бренда.</li>
+          <li data-ru="Собрала библиотеку шаблонов в Figma. Команда стала быстрее находить актуальные макеты и реже получать вопросы от тестировщиков." data-en="Built a Figma template library so the team could find current designs faster and received fewer questions from QA.">Собрала библиотеку шаблонов в Figma. Команда стала быстрее находить актуальные макеты и реже получать вопросы от тестировщиков.</li>
+        </ul>
       </div>
-    </div>
-
-        <div class="service">
+    </article>
+    <article class="service experience-entry">
       <div class="service-left">
-        <h2 data-ru="telegram-бот / mini-app" data-en="telegram bot / mini-app">telegram-бот / mini-app</h2>
-        <div class="price" data-ru="от 5 000 руб" data-en="from 5,000 &#8381;">от 5 000 руб</div>
+        <h2 data-ru="Платформа LP" data-en="Platforma LP">Платформа LP</h2>
+        <p class="experience-role" data-ru="UX/UI-дизайнер" data-en="UX/UI Designer">UX/UI-дизайнер</p>
+        <p class="experience-period" data-ru="Июнь 2021 — ноябрь 2023" data-en="June 2021 – November 2023">Июнь 2021 — ноябрь 2023</p>
       </div>
       <div class="service-right">
-        <div class="service-intro">
-          <h3 data-ru="продажи · поддержка · доступ к сервису" data-en="sales · support · service access">продажи · поддержка · доступ к сервису</h3>
-          <p data-ru="разработка бота с нуля или доработка действующего — под задачи бизнеса внутри мессенджера. бот заменяет часть ручной работы и поддерживает коммуникацию с клиентом." data-en="building a bot from scratch or improving an existing one — tailored to business needs inside a messenger. the bot takes over part of the manual work and keeps up communication with clients.">разработка бота с нуля или доработка действующего — под задачи бизнеса внутри мессенджера. бот заменяет часть ручной работы и поддерживает коммуникацию с клиентом.</p>
-        </div>
-        <div class="accordion">
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="брифинг" data-en="briefing">брифинг</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="определяю цель и ограничения — что должен сделать пользователь бота, и что мешает ему это сделать сейчас." data-en="i define the goal and constraints — what the bot's user should do, and what's stopping them right now.">определяю цель и ограничения — что должен сделать пользователь бота, и что мешает ему это сделать сейчас.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="прототип" data-en="prototype">прототип</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="собираю структуру сценариев — какой шаг отвечает за какую задачу, проектирую путь пользователя." data-en="i map out the scenario structure — which step handles which task — and design the user's path.">собираю структуру сценариев — какой шаг отвечает за какую задачу, проектирую путь пользователя.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="сборка" data-en="build">сборка</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="собираю бота и подключаю нужные интеграции под задачи бизнеса." data-en="i build the bot and connect the integrations the business needs.">собираю бота и подключаю нужные интеграции под задачи бизнеса.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="тестирование" data-en="testing">тестирование</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="проверяю сценарии на реальных кейсах, слежу, чтобы логика совпадала с задумкой." data-en="i test the scenarios on real cases, making sure the logic matches the intent.">проверяю сценарии на реальных кейсах, слежу, чтобы логика совпадала с задумкой.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="сдача" data-en="handover">сдача</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="передаю готового бота и документацию, помогаю с запуском." data-en="i hand over the finished bot with documentation and help with the launch.">передаю готового бота и документацию, помогаю с запуском.</p></div>
-          </div>
-        </div>
+        <ul class="experience-list">
+          <li data-ru="Конструктор сайтов: 400 тыс. пользователей, топ-3 в категории лендингов." data-en="Website builder with 400,000 users, ranked in the top three in the landing page category.">Конструктор сайтов: 400 тыс. пользователей, топ-3 в категории лендингов.</li>
+          <li data-ru="Собирала и адаптировала разделы личного кабинета на основе существующей дизайн-системы, добавляла новые компоненты." data-en="Built and adapted account sections using the existing design system and added new components.">Собирала и адаптировала разделы личного кабинета на основе существующей дизайн-системы, добавляла новые компоненты.</li>
+          <li data-ru="Разрабатывала интерфейс визуального редактора и согласовывала решения с разработчиками и продактом, чтобы сохранить единообразие интерфейса и его поведения." data-en="Designed the visual editor and aligned decisions with developers and the product manager to keep the interface and its behavior consistent.">Разрабатывала интерфейс визуального редактора и согласовывала решения с разработчиками и продактом, чтобы сохранить единообразие интерфейса и его поведения.</li>
+          <li data-ru="Участвовала в обсуждениях продуктовой стратегии и улучшений пользовательских сценариев." data-en="Contributed to product strategy discussions and improvements to user workflows.">Участвовала в обсуждениях продуктовой стратегии и улучшений пользовательских сценариев.</li>
+          <li data-ru="Разработала 20 шаблонов лендингов для конструктора." data-en="Designed 20 landing page templates for the builder.">Разработала 20 шаблонов лендингов для конструктора.</li>
+          <li data-ru="На отдельном проекте LMS была единственным дизайнером. Участвовала в анализе интервью и данных, формулировала UX-гипотезы и проектировала архитектуру, карты пути и сценарии для ученика, преподавателя и администратора." data-en="I was the sole designer on a separate learning management platform. I helped analyze interviews and data, formed UX hypotheses, and designed the interface architecture, journey maps, and workflows for learners, teachers, and administrators.">На отдельном проекте LMS была единственным дизайнером. Участвовала в анализе интервью и данных, формулировала UX-гипотезы и проектировала архитектуру, карты пути и сценарии для ученика, преподавателя и администратора.</li>
+        </ul>
       </div>
-    </div>
-
-    <div class="service">
-      <div class="service-left">
-        <h2 data-ru="мобильное приложение" data-en="mobile app">мобильное приложение</h2>
-        <div class="price" data-ru="от 15 000 руб" data-en="from 15,000 &#8381;">от 15 000 руб</div>
-      </div>
-      <div class="service-right">
-        <div class="service-intro">
-          <h3 data-ru="vibecode · прототип" data-en="vibecode · prototype">vibecode · прототип</h3>
-          <p data-ru="проектирование флоу небольшого приложения/сервиса и подготовка макетов к разработке. либо создание работающего продукта с помощью вайбкодинга. выбор формата зависит от сроков и нужна ли дизайн-система для вашей команды." data-en="designing the flow of a small app/service and preparing files for development. or building a working product with vibecoding. the format depends on timelines and whether your team needs a design system.">проектирование флоу небольшого приложения/сервиса и подготовка макетов к разработке. либо создание работающего продукта с помощью вайбкодинга. выбор формата зависит от сроков и нужна ли дизайн-система для вашей команды.</p>
-        </div>
-        <div class="accordion">
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="брифинг" data-en="briefing">брифинг</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="определяю цель и ограничения — что должен сделать пользователь, и что мешает ему это сделать сейчас." data-en="i define the goal and constraints — what the user should do, and what's stopping them right now.">определяю цель и ограничения — что должен сделать пользователь, и что мешает ему это сделать сейчас.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="прототип" data-en="prototype">прототип</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="собираю структуру экранов — какой блок отвечает за какую задачу, проектирую путь пользователя." data-en="i map out the screen structure — which block handles which task — and design the user's path.">собираю структуру экранов — какой блок отвечает за какую задачу, проектирую путь пользователя.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="дизайн" data-en="design">дизайн</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="формирую визуальный язык продукта с учетом контекста и потребностей аудитории." data-en="i shape the product's visual language based on context and audience needs.">формирую визуальный язык продукта с учетом контекста и потребностей аудитории.</p></div>
-          </div>
-          <div class="acc-item">
-            <button class="acc-trigger"><span data-ru="разработка" data-en="development">разработка</span><span class="acc-icon"></span></button>
-            <div class="acc-panel"><p data-ru="передаю в разработку/собираю прототип и веду ревью — слежу, чтобы результат совпадал с логикой макета." data-en="i hand off to development or build the prototype myself, then review it — making sure it matches the design logic.">передаю в разработку/собираю прототип и веду ревью — слежу, чтобы результат совпадал с логикой макета.</p></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-<div class="rule" style="margin-top:0; margin-bottom:62px;"></div>
+    </article>
   </section>
 
   <footer>
@@ -934,7 +853,7 @@
     document.getElementById('home').hidden = !!pageId;
     Object.values(PAGES).forEach(id => { document.getElementById(id).hidden = id !== pageId; });
     if (pageId){ window.scrollTo(0, 0); return; }
-    const id = (hash || '').slice(1);
+    const id = hash === '#resume' ? 'experience' : (hash || '').slice(1);
     const target = id && document.getElementById(id);
     if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
   }
